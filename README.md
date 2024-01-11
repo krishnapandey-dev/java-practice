@@ -7,7 +7,7 @@ Requires JDK 8 or later. Compile and run one exercise:
 ```sh
 mkdir -p build
 javac -d build src/*.java
-java -cp build Practice04Logic
+java -cp build Practice05Bitwise
 ```
 
 | Lesson | Topic | Source |
@@ -16,3 +16,4 @@ java -cp build Practice04Logic
 | 02 | Arithmetic operators | [Practice02Arithmetic.java](src/Practice02Arithmetic.java) |
 | 03 | Casting and numeric parsing | [Practice03Casting.java](src/Practice03Casting.java) |
 | 04 | Comparison and logical operators | [Practice04Logic.java](src/Practice04Logic.java) |
+| 05 | Bitwise operators | [Practice05Bitwise.java](src/Practice05Bitwise.java) |
