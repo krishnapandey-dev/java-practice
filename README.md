@@ -7,7 +7,7 @@ Requires JDK 8 or later. Compile and run one exercise:
 ```sh
 mkdir -p build
 javac -d build src/*.java
-java -cp build Practice07Switch
+java -cp build Practice09WhileLoops
 ```
 
 | Lesson | Topic | Source |
@@ -19,3 +19,5 @@ java -cp build Practice07Switch
 | 05 | Bitwise operators | [Practice05Bitwise.java](src/Practice05Bitwise.java) |
 | 06 | If else and ternary expressions | [Practice06Conditionals.java](src/Practice06Conditionals.java) |
 | 07 | Switch statements | [Practice07Switch.java](src/Practice07Switch.java) |
+| 08 | For loops and accumulators | [Practice08ForLoops.java](src/Practice08ForLoops.java) |
+| 09 | While and do while loops | [Practice09WhileLoops.java](src/Practice09WhileLoops.java) |
