@@ -7,7 +7,7 @@ Requires JDK 8 or later. Compile and run one exercise:
 ```sh
 mkdir -p build
 javac -d build src/*.java
-java -cp build Practice09WhileLoops
+java -cp build Practice11LoopControl
 ```
 
 | Lesson | Topic | Source |
@@ -21,3 +21,5 @@ java -cp build Practice09WhileLoops
 | 07 | Switch statements | [Practice07Switch.java](src/Practice07Switch.java) |
 | 08 | For loops and accumulators | [Practice08ForLoops.java](src/Practice08ForLoops.java) |
 | 09 | While and do while loops | [Practice09WhileLoops.java](src/Practice09WhileLoops.java) |
+| 10 | Nested loops and patterns | [Practice10NestedLoops.java](src/Practice10NestedLoops.java) |
+| 11 | Break and continue | [Practice11LoopControl.java](src/Practice11LoopControl.java) |
