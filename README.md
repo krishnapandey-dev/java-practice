@@ -7,7 +7,7 @@ Requires JDK 8 or later. Compile and run one exercise:
 ```sh
 mkdir -p build
 javac -d build src/*.java
-java -cp build Practice11LoopControl
+java -cp build Practice12Methods
 ```
 
 | Lesson | Topic | Source |
@@ -23,3 +23,4 @@ java -cp build Practice11LoopControl
 | 09 | While and do while loops | [Practice09WhileLoops.java](src/Practice09WhileLoops.java) |
 | 10 | Nested loops and patterns | [Practice10NestedLoops.java](src/Practice10NestedLoops.java) |
 | 11 | Break and continue | [Practice11LoopControl.java](src/Practice11LoopControl.java) |
+| 12 | Methods and overloading | [Practice12Methods.java](src/Practice12Methods.java) |
