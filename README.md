@@ -7,7 +7,7 @@ Requires JDK 8 or later. Compile and run one exercise:
 ```sh
 mkdir -p build
 javac -d build src/*.java
-java -cp build Practice12Methods
+java -cp build Practice13Recursion
 ```
 
 | Lesson | Topic | Source |
@@ -24,3 +24,4 @@ java -cp build Practice12Methods
 | 10 | Nested loops and patterns | [Practice10NestedLoops.java](src/Practice10NestedLoops.java) |
 | 11 | Break and continue | [Practice11LoopControl.java](src/Practice11LoopControl.java) |
 | 12 | Methods and overloading | [Practice12Methods.java](src/Practice12Methods.java) |
+| 13 | Recursion and base cases | [Practice13Recursion.java](src/Practice13Recursion.java) |
