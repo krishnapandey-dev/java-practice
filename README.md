@@ -7,7 +7,7 @@ Requires JDK 8 or later. Compile and run one exercise:
 ```sh
 mkdir -p build
 javac -d build src/*.java
-java -cp build Practice15ArrayRotation
+java -cp build Practice16Matrices
 ```
 
 | Lesson | Topic | Source |
@@ -27,3 +27,4 @@ java -cp build Practice15ArrayRotation
 | 13 | Recursion and base cases | [Practice13Recursion.java](src/Practice13Recursion.java) |
 | 14 | Arrays and aggregate values | [Practice14Arrays.java](src/Practice14Arrays.java) |
 | 15 | Array reversal and rotation | [Practice15ArrayRotation.java](src/Practice15ArrayRotation.java) |
+| 16 | Matrices and transpose | [Practice16Matrices.java](src/Practice16Matrices.java) |
