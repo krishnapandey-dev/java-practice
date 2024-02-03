@@ -7,7 +7,7 @@ Requires JDK 8 or later. Compile and run one exercise:
 ```sh
 mkdir -p build
 javac -d build src/*.java
-java -cp build Practice16Matrices
+java -cp build Practice18Palindromes
 ```
 
 | Lesson | Topic | Source |
@@ -28,3 +28,5 @@ java -cp build Practice16Matrices
 | 14 | Arrays and aggregate values | [Practice14Arrays.java](src/Practice14Arrays.java) |
 | 15 | Array reversal and rotation | [Practice15ArrayRotation.java](src/Practice15ArrayRotation.java) |
 | 16 | Matrices and transpose | [Practice16Matrices.java](src/Practice16Matrices.java) |
+| 17 | Strings and character operations | [Practice17Strings.java](src/Practice17Strings.java) |
+| 18 | Palindromes and string building | [Practice18Palindromes.java](src/Practice18Palindromes.java) |
