@@ -7,7 +7,7 @@ Requires JDK 8 or later. Compile and run one exercise:
 ```sh
 mkdir -p build
 javac -d build src/*.java
-java -cp build Practice18Palindromes
+java -cp build Practice19Primes
 ```
 
 | Lesson | Topic | Source |
@@ -30,3 +30,4 @@ java -cp build Practice18Palindromes
 | 16 | Matrices and transpose | [Practice16Matrices.java](src/Practice16Matrices.java) |
 | 17 | Strings and character operations | [Practice17Strings.java](src/Practice17Strings.java) |
 | 18 | Palindromes and string building | [Practice18Palindromes.java](src/Practice18Palindromes.java) |
+| 19 | Prime numbers and divisibility | [Practice19Primes.java](src/Practice19Primes.java) |
