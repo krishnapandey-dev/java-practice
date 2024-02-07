@@ -7,7 +7,7 @@ Requires JDK 8 or later. Compile and run one exercise:
 ```sh
 mkdir -p build
 javac -d build src/*.java
-java -cp build Practice19Primes
+java -cp build Practice20Search
 ```
 
 | Lesson | Topic | Source |
@@ -31,3 +31,4 @@ java -cp build Practice19Primes
 | 17 | Strings and character operations | [Practice17Strings.java](src/Practice17Strings.java) |
 | 18 | Palindromes and string building | [Practice18Palindromes.java](src/Practice18Palindromes.java) |
 | 19 | Prime numbers and divisibility | [Practice19Primes.java](src/Practice19Primes.java) |
+| 20 | Linear and binary search | [Practice20Search.java](src/Practice20Search.java) |
