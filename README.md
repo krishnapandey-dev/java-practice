@@ -7,7 +7,7 @@ Requires JDK 8 or later. Compile and run one exercise:
 ```sh
 mkdir -p build
 javac -d build src/*.java
-java -cp build Practice22InsertionSort
+java -cp build Practice24Encapsulation
 ```
 
 | Lesson | Topic | Source |
@@ -34,3 +34,5 @@ java -cp build Practice22InsertionSort
 | 20 | Linear and binary search | [Practice20Search.java](src/Practice20Search.java) |
 | 21 | Bubble sort | [Practice21BubbleSort.java](src/Practice21BubbleSort.java) |
 | 22 | Insertion sort | [Practice22InsertionSort.java](src/Practice22InsertionSort.java) |
+| 23 | Classes and constructors | [Practice23Classes.java](src/Practice23Classes.java) |
+| 24 | Encapsulation and validation | [Practice24Encapsulation.java](src/Practice24Encapsulation.java) |
