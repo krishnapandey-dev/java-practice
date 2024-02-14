@@ -7,7 +7,7 @@ Requires JDK 8 or later. Compile and run one exercise:
 ```sh
 mkdir -p build
 javac -d build src/*.java
-java -cp build Practice24Encapsulation
+java -cp build Practice26Abstraction
 ```
 
 | Lesson | Topic | Source |
@@ -36,3 +36,5 @@ java -cp build Practice24Encapsulation
 | 22 | Insertion sort | [Practice22InsertionSort.java](src/Practice22InsertionSort.java) |
 | 23 | Classes and constructors | [Practice23Classes.java](src/Practice23Classes.java) |
 | 24 | Encapsulation and validation | [Practice24Encapsulation.java](src/Practice24Encapsulation.java) |
+| 25 | Inheritance and overriding | [Practice25Inheritance.java](src/Practice25Inheritance.java) |
+| 26 | Abstract classes and polymorphism | [Practice26Abstraction.java](src/Practice26Abstraction.java) |
