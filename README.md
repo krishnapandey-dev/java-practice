@@ -7,7 +7,7 @@ Requires JDK 8 or later. Compile and run one exercise:
 ```sh
 mkdir -p build
 javac -d build src/*.java
-java -cp build Practice26Abstraction
+java -cp build Practice29Enums
 ```
 
 | Lesson | Topic | Source |
@@ -38,3 +38,6 @@ java -cp build Practice26Abstraction
 | 24 | Encapsulation and validation | [Practice24Encapsulation.java](src/Practice24Encapsulation.java) |
 | 25 | Inheritance and overriding | [Practice25Inheritance.java](src/Practice25Inheritance.java) |
 | 26 | Abstract classes and polymorphism | [Practice26Abstraction.java](src/Practice26Abstraction.java) |
+| 27 | Interfaces and lambdas | [Practice27Interfaces.java](src/Practice27Interfaces.java) |
+| 28 | Static members and constants | [Practice28StaticMembers.java](src/Practice28StaticMembers.java) |
+| 29 | Enums and value equality | [Practice29Enums.java](src/Practice29Enums.java) |
