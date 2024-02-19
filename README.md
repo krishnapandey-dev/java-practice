@@ -7,7 +7,7 @@ Requires JDK 8 or later. Compile and run one exercise:
 ```sh
 mkdir -p build
 javac -d build src/*.java
-java -cp build Practice29Enums
+java -cp build Practice30Exceptions
 ```
 
 | Lesson | Topic | Source |
@@ -41,3 +41,4 @@ java -cp build Practice29Enums
 | 27 | Interfaces and lambdas | [Practice27Interfaces.java](src/Practice27Interfaces.java) |
 | 28 | Static members and constants | [Practice28StaticMembers.java](src/Practice28StaticMembers.java) |
 | 29 | Enums and value equality | [Practice29Enums.java](src/Practice29Enums.java) |
+| 30 | Exception handling | [Practice30Exceptions.java](src/Practice30Exceptions.java) |
