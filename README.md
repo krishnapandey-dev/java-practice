@@ -7,7 +7,7 @@ Requires JDK 8 or later. Compile and run one exercise:
 ```sh
 mkdir -p build
 javac -d build src/*.java
-java -cp build Practice30Exceptions
+java -cp build Practice31Generics
 ```
 
 | Lesson | Topic | Source |
@@ -42,3 +42,4 @@ java -cp build Practice30Exceptions
 | 28 | Static members and constants | [Practice28StaticMembers.java](src/Practice28StaticMembers.java) |
 | 29 | Enums and value equality | [Practice29Enums.java](src/Practice29Enums.java) |
 | 30 | Exception handling | [Practice30Exceptions.java](src/Practice30Exceptions.java) |
+| 31 | Generic classes | [Practice31Generics.java](src/Practice31Generics.java) |
