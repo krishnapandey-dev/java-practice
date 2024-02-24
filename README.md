@@ -7,7 +7,7 @@ Requires JDK 8 or later. Compile and run one exercise:
 ```sh
 mkdir -p build
 javac -d build src/*.java
-java -cp build Practice31Generics
+java -cp build Practice33Sets
 ```
 
 | Lesson | Topic | Source |
@@ -43,3 +43,5 @@ java -cp build Practice31Generics
 | 29 | Enums and value equality | [Practice29Enums.java](src/Practice29Enums.java) |
 | 30 | Exception handling | [Practice30Exceptions.java](src/Practice30Exceptions.java) |
 | 31 | Generic classes | [Practice31Generics.java](src/Practice31Generics.java) |
+| 32 | ArrayList operations | [Practice32Arraylist.java](src/Practice32Arraylist.java) |
+| 33 | Sets and duplicate removal | [Practice33Sets.java](src/Practice33Sets.java) |
