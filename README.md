@@ -7,7 +7,7 @@ Requires JDK 8 or later. Compile and run one exercise:
 ```sh
 mkdir -p build
 javac -d build src/*.java
-java -cp build Practice33Sets
+java -cp build Practice34Maps
 ```
 
 | Lesson | Topic | Source |
@@ -45,3 +45,4 @@ java -cp build Practice33Sets
 | 31 | Generic classes | [Practice31Generics.java](src/Practice31Generics.java) |
 | 32 | ArrayList operations | [Practice32Arraylist.java](src/Practice32Arraylist.java) |
 | 33 | Sets and duplicate removal | [Practice33Sets.java](src/Practice33Sets.java) |
+| 34 | Maps and frequency counting | [Practice34Maps.java](src/Practice34Maps.java) |
