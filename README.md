@@ -7,7 +7,7 @@ Requires JDK 8 or later. Compile and run one exercise:
 ```sh
 mkdir -p build
 javac -d build src/*.java
-java -cp build Practice34Maps
+java -cp build Practice36Queues
 ```
 
 | Lesson | Topic | Source |
@@ -46,3 +46,5 @@ java -cp build Practice34Maps
 | 32 | ArrayList operations | [Practice32Arraylist.java](src/Practice32Arraylist.java) |
 | 33 | Sets and duplicate removal | [Practice33Sets.java](src/Practice33Sets.java) |
 | 34 | Maps and frequency counting | [Practice34Maps.java](src/Practice34Maps.java) |
+| 35 | Stacks and balanced brackets | [Practice35Stack.java](src/Practice35Stack.java) |
+| 36 | Queues and priority queues | [Practice36Queues.java](src/Practice36Queues.java) |
