@@ -7,7 +7,7 @@ Requires JDK 8 or later. Compile and run one exercise:
 ```sh
 mkdir -p build
 javac -d build src/*.java
-java -cp build Practice36Queues
+java -cp build Practice38Comparators
 ```
 
 | Lesson | Topic | Source |
@@ -48,3 +48,5 @@ java -cp build Practice36Queues
 | 34 | Maps and frequency counting | [Practice34Maps.java](src/Practice34Maps.java) |
 | 35 | Stacks and balanced brackets | [Practice35Stack.java](src/Practice35Stack.java) |
 | 36 | Queues and priority queues | [Practice36Queues.java](src/Practice36Queues.java) |
+| 37 | Singly linked lists | [Practice37LinkedList.java](src/Practice37LinkedList.java) |
+| 38 | Comparators and sorting objects | [Practice38Comparators.java](src/Practice38Comparators.java) |
