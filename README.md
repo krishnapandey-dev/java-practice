@@ -7,7 +7,7 @@ Requires JDK 8 or later. Compile and run one exercise:
 ```sh
 mkdir -p build
 javac -d build src/*.java
-java -cp build Practice38Comparators
+java -cp build Practice40Files
 ```
 
 | Lesson | Topic | Source |
@@ -50,3 +50,5 @@ java -cp build Practice38Comparators
 | 36 | Queues and priority queues | [Practice36Queues.java](src/Practice36Queues.java) |
 | 37 | Singly linked lists | [Practice37LinkedList.java](src/Practice37LinkedList.java) |
 | 38 | Comparators and sorting objects | [Practice38Comparators.java](src/Practice38Comparators.java) |
+| 39 | Streams and reductions | [Practice39Streams.java](src/Practice39Streams.java) |
+| 40 | Text files and resource handling | [Practice40Files.java](src/Practice40Files.java) |
