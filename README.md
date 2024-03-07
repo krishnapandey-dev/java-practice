@@ -7,7 +7,7 @@ Requires JDK 8 or later. Compile and run one exercise:
 ```sh
 mkdir -p build
 javac -d build src/*.java
-java -cp build Practice40Files
+java -cp build Practice43Graphs
 ```
 
 | Lesson | Topic | Source |
@@ -52,3 +52,6 @@ java -cp build Practice40Files
 | 38 | Comparators and sorting objects | [Practice38Comparators.java](src/Practice38Comparators.java) |
 | 39 | Streams and reductions | [Practice39Streams.java](src/Practice39Streams.java) |
 | 40 | Text files and resource handling | [Practice40Files.java](src/Practice40Files.java) |
+| 41 | Two sum with a hash map | [Practice41TwoSum.java](src/Practice41TwoSum.java) |
+| 42 | Binary tree traversals | [Practice42Trees.java](src/Practice42Trees.java) |
+| 43 | Graph breadth first search | [Practice43Graphs.java](src/Practice43Graphs.java) |
