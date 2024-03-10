@@ -7,7 +7,7 @@ Requires JDK 8 or later. Compile and run one exercise:
 ```sh
 mkdir -p build
 javac -d build src/*.java
-java -cp build Practice43Graphs
+java -cp build Practice44Gradebook
 ```
 
 | Lesson | Topic | Source |
@@ -55,3 +55,4 @@ java -cp build Practice43Graphs
 | 41 | Two sum with a hash map | [Practice41TwoSum.java](src/Practice41TwoSum.java) |
 | 42 | Binary tree traversals | [Practice42Trees.java](src/Practice42Trees.java) |
 | 43 | Graph breadth first search | [Practice43Graphs.java](src/Practice43Graphs.java) |
+| 44 | Student gradebook mini project | [Practice44Gradebook.java](src/Practice44Gradebook.java) |
